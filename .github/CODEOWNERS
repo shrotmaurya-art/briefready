@@ -1,0 +1,43 @@
+# CODEOWNERS — provisional draft for J-01.
+# Replace the placeholder handles (@TODO-dev-b, @TODO-dev-c) with the real
+# GitHub usernames of Dev B and Dev C before relying on auto-review requests.
+# Syntax: <path pattern> <@owner> [<@owner> ...]
+
+# Default owner for the repository until folders are split.
+*                              @shrotmaurya-art
+
+# --- Dev A: Platform, Access and Security ---
+/.github/                      @shrotmaurya-art
+/docs/dev-a/                   @shrotmaurya-art
+/docs/MASTER_PLAN.md           @shrotmaurya-art
+/src/server-core/              @shrotmaurya-art
+/src/shared/                   @shrotmaurya-art
+/src/components/               @shrotmaurya-art
+/src/app/                      @shrotmaurya-art
+/src/modules/platform/         @shrotmaurya-art
+/supabase/                     @shrotmaurya-art
+/tests/rls/                    @shrotmaurya-art
+/package.json                  @shrotmaurya-art
+/package-lock.json             @shrotmaurya-art
+/eslint.config.mjs             @shrotmaurya-art
+/tsconfig.json                 @shrotmaurya-art
+/next.config.ts                @shrotmaurya-art
+
+# --- Dev B: AI Intelligence and Requirements ---
+# Ownership disabled until the real Dev B GitHub username is provided.
+# Uncomment and replace the placeholder before relying on auto-review.
+# /docs/dev-b/                 @TODO-dev-b
+# /src/modules/analysis/       @TODO-dev-b
+
+# --- Dev C: Collaboration, Delivery and Release ---
+# Ownership disabled until the real Dev C GitHub username is provided.
+# Uncomment and replace the placeholder before relying on auto-review.
+# /docs/dev-c/                 @TODO-dev-c
+# /src/modules/collab/         @TODO-dev-c
+# /tests/e2e/                  @TODO-dev-c
+# /playwright.config.ts        @TODO-dev-c
+
+# --- Frozen contracts need all three reviewers ---
+# Only Dev A is active until the Dev B and Dev C usernames are provided.
+/docs/contracts/               @shrotmaurya-art
+# /docs/contracts/             @shrotmaurya-art @TODO-dev-b @TODO-dev-c
