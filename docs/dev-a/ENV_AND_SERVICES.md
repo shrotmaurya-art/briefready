@@ -40,6 +40,22 @@ introduces it. Never commit real secrets.
 | Email / SMTP provider | Invitation and notification email | A | Provider not yet confirmed |
 | Vercel | Preview, staging and production hosting | C | Env vars hold keys |
 
+## Continuous integration
+
+> **Current status (2026-12-10): GitHub Actions CI is unavailable due to GitHub
+> billing restrictions.** We are not enabling billing or upgrading to a paid plan,
+> so workflows do not run on this account for now. Do not treat GitHub Actions as
+> the gate. Run the checks locally before every Pull Request:
+>
+> ```bash
+> npm run lint
+> npm run typecheck
+> npm test
+> ```
+>
+> `.github/workflows/ci.yml` stays in the repo so CI can be switched on later
+> without rework. Free alternatives are listed in `TROUBLESHOOTING.md`.
+
 ## Setup
 
 ```bash

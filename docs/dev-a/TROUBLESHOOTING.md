@@ -32,6 +32,28 @@ Recurring problems and fixes. Add a new entry whenever a problem costs real time
 - Reproduce locally: `npm run lint`, `npm run typecheck`, `npm test`.
 - The CI job is named `checks`; branch protection requires that exact name.
 
+### GitHub Actions does not run (billing restriction)
+- This account cannot use GitHub Actions without enabling billing. We are **not**
+  enabling billing or upgrading any plan.
+- Gate Pull Requests with local checks instead: `npm run lint`, `npm run typecheck`,
+  `npm test`. The workflow in `.github/workflows/ci.yml` stays for later.
+- Free alternatives (no paid plan), in order of preference:
+  1. Local gate: run the three commands above, optionally via a `pre-push`
+     hook (e.g. Husky) so a failing check cannot be pushed.
+  2. `act` (`npx act`) to execute the existing workflow locally with Docker.
+  3. A free hosted CI plan: CircleCI free tier, GitLab CI free tier on a mirror,
+     or AppVeyor/Travis CI for open-source repositories.
+- If the repository can become public, GitHub Actions standard runners are free
+  for public repos, but do not depend on them while billing is restricted.
+
+### Typecheck fails on a clean checkout with `Cannot find name 'LayoutProps'`
+- This Next.js version generates `LayoutProps`, `PageProps` and route types on
+  `next dev`, `next build`, or `next typegen`. A clean checkout has no
+  `.next/types`, so a bare `tsc --noEmit` fails even though it passes locally.
+- Fix: run `next typegen` before the compiler, e.g. set the `typecheck` script to
+  `next typegen && tsc --noEmit`. `next-env.d.ts` and `.next` are git-ignored.
+- Verified locally on 2026-12-10: `next typegen && tsc --noEmit` exited 0.
+
 ### `npm test` exits with "No test files found"
 - Expected before the first tests exist. The script uses `--passWithNoTests`.
 - Add the Vitest config with the first real tests.
