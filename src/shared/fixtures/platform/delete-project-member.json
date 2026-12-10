@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "data": {
+    "id": "33333333-3333-4333-8333-333333333334",
+    "user_id": "22222222-2222-4222-8222-222222222223",
+    "full_name": "Sam Designer",
+    "email": "sam@example.com",
+    "role": "designer",
+    "project_role": "designer",
+    "member_kind": "team"
+  }
+}

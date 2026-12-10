@@ -1,0 +1,18 @@
+{
+  "ok": true,
+  "data": {
+    "id": "44444444-4444-4444-8444-444444444444",
+    "workspace_id": "11111111-1111-4111-8111-111111111111",
+    "name": "Website Redesign v2",
+    "description": "Redesign the marketing website.",
+    "client_name": "Alex Client",
+    "client_email": "alex.client@example.com",
+    "status": "active",
+    "stage": "discovery",
+    "my_capabilities": [
+      "project.view",
+      "analysis.run",
+      "brief.edit"
+    ]
+  }
+}

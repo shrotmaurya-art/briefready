@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "data": {
+    "kind": "workspace",
+    "workspace_name": "Acme Studio",
+    "project_name": null,
+    "email_masked": "n***@example.com",
+    "status": "pending"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "data": {
+    "id": "55555555-5555-4555-8555-555555555556",
+    "email": "alex.client@example.com",
+    "role": null,
+    "status": "revoked",
+    "expires_at": "2026-12-17T10:00:00.000Z"
+  }
+}

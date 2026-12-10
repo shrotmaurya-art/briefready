@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "data": [
+    {
+      "id": "33333333-3333-4333-8333-333333333333",
+      "user_id": "22222222-2222-4222-8222-222222222222",
+      "full_name": "Jane Owner",
+      "email": "jane@example.com",
+      "role": "owner",
+      "project_role": null,
+      "member_kind": "team"
+    },
+    {
+      "id": "33333333-3333-4333-8333-333333333334",
+      "user_id": "22222222-2222-4222-8222-222222222223",
+      "full_name": "Sam Designer",
+      "email": "sam@example.com",
+      "role": "designer",
+      "project_role": "designer",
+      "member_kind": "team"
+    }
+  ]
+}
