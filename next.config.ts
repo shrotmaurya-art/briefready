@@ -1,7 +1,10 @@
-import type { NextConfig } from "next";
+﻿import type { NextConfig } from "next";
+
+if (process.env.NODE_ENV === "production" && (process.env.MOCK_MODE ?? "").trim() !== "") {
+  throw new Error("MOCK_MODE must be empty in production.");
+}
 
 const nextConfig: NextConfig = {
-  /* config options here */
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {
@@ -15,3 +18,4 @@ const nextConfig: NextConfig = {
 };
 
 export default nextConfig;
+
