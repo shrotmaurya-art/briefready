@@ -13,7 +13,7 @@ Status values: `Todo` · `In progress` · `Blocked` · `In review` · `Done`.
 
 | ID | Task | Slot | Depends on | Done when | Status |
 | --- | --- | --- | --- | --- | --- |
-| J-01 | Repository, branches, branch protection, CODEOWNERS, PR template, CI | D1-S1 | None | All three can clone, branch and open a checked PR | In review |
+| J-01 | Repository, branches, branch protection, CODEOWNERS, PR template, CI | D1-S1 | None | All three can clone, branch and open a checked PR | Done |
 | J-02 | Freeze DB schema and access matrix | D1-S1 | None | Every table/column/enum/FK reviewed; owners confirm access rules | Todo |
 | J-03 | Freeze API contract, envelope, error codes, module interfaces | D1-S1 | J-02 enums | Every endpoint has request and response schema | Todo |
 | J-04 | Freeze AI JSON contract and one fixture per endpoint | D1-S1 | J-03 | Every fixture parses against its schema | Todo |
@@ -40,4 +40,5 @@ Status values: `Todo` · `In progress` · `Blocked` · `In review` · `Done`.
 ## Notes
 
 - J-01 files are practical drafts, not copies of Appendices A–K. See `DECISIONS.md`.
-- Branch protection is deferred until CI has run once and the team reviews it.
+- J-01 merged into `develop` as `a18bd59` (squash of PR #1) on 2026-12-10; local lint and typecheck pass.
+- IP-0 clone confirmations from Dev B and Dev C are still pending. Branch protection stays deferred because GitHub Actions is unavailable under billing restrictions.

@@ -7,7 +7,7 @@ Source: `docs/MASTER_PLAN.md` section 7.12 (CP0–CP6) and task J-01 (IP-0).
 
 | ID | What | When | Status | Evidence / notes |
 | --- | --- | --- | --- | --- |
-| IP-0 | Repository ready: Dev B and Dev C can clone, see `AGENTS.md`, and start branches from `develop` | After J-01 merges | **In progress** | Collaboration with Dev B and Dev C is established (2026-12-10); clone/`AGENTS.md` confirmation not yet logged |
+| IP-0 | Repository ready: Dev B and Dev C can clone, see `AGENTS.md`, and start branches from `develop` | After J-01 merges | **In progress** | J-01 merged to `develop` as `a18bd59` (2026-12-10). Collaboration established; Dev B/C clone confirmations pending |
 | CP0 | Contract freeze: repo, protection, CI, contracts, fixtures, scaffold | End D1-S1 | Todo | |
 | CP1 | Foundation: baseline DB, guards, auth, RLS v1, fixtures, Vercel skeleton | End D1-S3 | Todo | |
 | CP2 | Vertical slice 1: onboarding, project shell, real analysis, drafts, Q&A backend | End D2-S1 | Todo | |
@@ -25,6 +25,20 @@ only when both Dev B and Dev C have confirmed.
 | --- | --- | --- | --- |
 | Dev B | Pending | 2026-12-10 | Collaboration established; clone confirmation pending |
 | Dev C | Pending | 2026-12-10 | Collaboration established; clone confirmation pending |
+
+## J-01 merge record
+
+| Item | Value |
+| --- | --- |
+| PR | https://github.com/shrotmaurya-art/briefready/pull/1 |
+| Source → target | `a/J-01-repo-foundation` → `develop` |
+| Squash merge commit | `a18bd59220c40faafd1fe654172af21b227d0d74` (`a18bd59`) |
+| Merged at | 2026-12-10T12:14:13Z |
+| Commits squashed | `b8a768f`, `ff3bc6d` |
+| Files changed | 17 |
+| Feature branch | Deleted after merge (GitHub auto-deleted the remote; local branch removed) |
+| CI | GitHub Actions unavailable (billing restriction); local lint + typecheck pass; `npm test` has no test files |
+| Branch protection | Not enabled (CI unavailable; deferred) |
 
 ## Message sent to Dev B and Dev C (IP-0)
 
