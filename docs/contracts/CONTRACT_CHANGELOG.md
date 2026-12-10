@@ -27,3 +27,4 @@ Any mock, stub or placeholder is marked with a code comment TODO(DEP-xx) naming 
 | Date | Change | Author |
 | --- | --- | --- |
 | 2026-12-10 | Initial contracts extracted from master plan version 1.0 | Dev A |
+| 2026-12-10 | Pre-CP0 fix in `db-access-matrix.md`: added `OA` to `Select` on project child tables to match Section 1.7 `all` scope; noted creator auto-assignment on `projects` insert and `client_shared`-only constraint for client `resource_permissions` | Dev A |
