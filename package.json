@@ -8,7 +8,11 @@
     "start": "next start",
     "lint": "eslint",
     "typecheck": "next typegen && tsc --noEmit",
-    "test": "vitest run --passWithNoTests"
+    "test": "vitest run --passWithNoTests",
+    "db:types": "node scripts/db-types.mjs",
+    "db:push": "supabase db push",
+    "seed": "tsx scripts/seed.ts",
+    "test:rls": "vitest run --config vitest.rls.config.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.19.0",
