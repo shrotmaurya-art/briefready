@@ -1,0 +1,72 @@
+{
+  "ok": true,
+  "data": {
+    "id": "22222222-2222-4222-8222-222222222222",
+    "project_id": "33333333-3333-4333-8333-333333333333",
+    "version_no": 1,
+    "trigger": "initial",
+    "status": "succeeded",
+    "error_message": null,
+    "prompt_version": "v1",
+    "created_at": "2026-12-10T10:00:00Z",
+    "requirements": [
+      {
+        "id": "44444444-4444-4444-8444-444444444441",
+        "item_key": "I-001",
+        "label": "confirmed",
+        "kind": "deliverable",
+        "description": "Build a website as the primary deliverable.",
+        "quote": "website",
+        "quote_start": 15,
+        "quote_end": 22,
+        "quote_verified": true,
+        "evidence_source_type": "request",
+        "evidence_source_id": "11111111-1111-4111-8111-111111111111",
+        "trust_source": "client_said",
+        "module_key": null,
+        "review_status": "pending",
+        "internal_note": null
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444442",
+        "item_key": "I-002",
+        "label": "unclear",
+        "kind": "design",
+        "description": "Client asked for a modern look without visual references.",
+        "quote": "modern",
+        "quote_start": 8,
+        "quote_end": 14,
+        "quote_verified": true,
+        "evidence_source_type": "request",
+        "evidence_source_id": "11111111-1111-4111-8111-111111111111",
+        "trust_source": "client_said",
+        "module_key": null,
+        "review_status": "pending",
+        "internal_note": null
+      }
+    ],
+    "modules": [],
+    "vague_terms": [
+      {
+        "term": "modern",
+        "quote": "modern",
+        "reason": "Subjective design term; needs visual references or specific style criteria.",
+        "source": "builtin",
+        "start": 8,
+        "end": 14
+      }
+    ],
+    "questions": [
+      {
+        "id": "55555555-5555-4555-8555-555555555551",
+        "text": "Which pages do you need?",
+        "priority": "high",
+        "answer_options": [],
+        "linked_item_keys": ["I-003"],
+        "status": "draft",
+        "published_at": null
+      }
+    ],
+    "recommendations": []
+  }
+}

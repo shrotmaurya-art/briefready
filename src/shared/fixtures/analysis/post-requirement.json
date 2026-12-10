@@ -1,0 +1,20 @@
+{
+  "ok": true,
+  "data": {
+    "id": "44444444-4444-4444-8444-444444444449",
+    "item_key": "I-005",
+    "label": "unclear",
+    "kind": "constraint",
+    "description": "Mobile-first layout added by developer.",
+    "quote": null,
+    "quote_start": null,
+    "quote_end": null,
+    "quote_verified": false,
+    "evidence_source_type": null,
+    "evidence_source_id": null,
+    "trust_source": "added_by_you",
+    "module_key": null,
+    "review_status": "accepted",
+    "internal_note": "Confirm viewport breakpoints with client."
+  }
+}

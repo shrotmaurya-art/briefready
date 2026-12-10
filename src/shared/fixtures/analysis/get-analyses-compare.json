@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "data": {
+    "from_version_id": "22222222-2222-4222-8222-222222222222",
+    "to_version_id": "22222222-2222-4222-8222-222222222223",
+    "added": [
+      {
+        "id": "44444444-4444-4444-8444-444444444443",
+        "item_key": "I-004",
+        "label": "confirmed",
+        "kind": "scope",
+        "description": "5 pages: Home, About, Services, Blog, Contact.",
+        "quote": "Home, About, Services, Blog, and Contact",
+        "quote_start": 0,
+        "quote_end": 40,
+        "quote_verified": true,
+        "evidence_source_type": "response",
+        "evidence_source_id": "66666666-6666-4666-8666-666666666661",
+        "trust_source": "client_said",
+        "module_key": null,
+        "review_status": "pending",
+        "internal_note": null
+      }
+    ],
+    "removed": [],
+    "changed": []
+  }
+}
