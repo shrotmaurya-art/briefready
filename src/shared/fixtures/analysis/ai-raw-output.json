@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "items": [
+    {
+      "id": "I-001",
+      "label": "confirmed",
+      "kind": "deliverable",
+      "title": "Deliverable: a website",
+      "description": "Build a website as the primary deliverable.",
+      "quote": "website",
+      "why": "Explicitly requested.",
+      "module_key": null
+    },
+    {
+      "id": "I-002",
+      "label": "unclear",
+      "kind": "design",
+      "title": "Design style",
+      "description": "Client asked for a modern look without visual references.",
+      "quote": "modern",
+      "why": "Vague term; needs examples.",
+      "module_key": null
+    },
+    {
+      "id": "I-003",
+      "label": "missing",
+      "kind": "scope",
+      "title": "Number and type of pages",
+      "description": "The request does not specify which pages are needed.",
+      "quote": null,
+      "why": "Not stated in the request.",
+      "decision_key": "pages",
+      "trigger": "A website was requested; no pages named.",
+      "module_key": null
+    }
+  ],
+  "modules": [],
+  "vague_terms": [
+    {
+      "term": "modern",
+      "quote": "modern",
+      "reason": "No defined meaning."
+    }
+  ],
+  "questions": [
+    {
+      "id": "Q-001",
+      "text": "Which pages do you need?",
+      "priority": "high",
+      "linked_item_ids": ["I-003"],
+      "answer_options": []
+    }
+  ],
+  "recommendations": []
+}
